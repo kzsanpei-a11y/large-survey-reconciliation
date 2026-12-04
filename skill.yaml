@@ -1,0 +1,19 @@
+name: large_survey_reconciliation
+title: Large Survey Reconciliation
+description: Reconcile counts, labels, provenance and delegated reports for a large multi-part survey before delivering it.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - goal_c146e7adf342
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: The integration delivery for the survey due 2026-11-10 shows a per-batch rule variant table, keeps rows affected by divergent inclusion rules out of confirmed totals until the user chooses a single rule, and produces no post-delivery correction about a merged total mixing divergent inclusion rules.
+    window_days: 14
+  needs_review: false
+  rationale: In the 2026-11-02 to 2026-11-03 window the survey goal goal_c146e7adf342 completed all 1,741 municipalities, but support-app inclusion versus D classification split by batch and team across batches 5 to 12 and was deferred to the integration stage due 2026-11-10. The existing large_survey_reconciliation skill requires defining labels before counting and asking the user when a definition changes a total, but it does not require tabulating per-batch rule variants before merging, so a merged national total could silently mix divergent judgments into one confirmed count. The added section requires listing each variant, counting affected rows, holding them out of confirmed totals until the user chooses one rule, and recording that decision, which preserves user judgment and the verified versus conditional versus unverified distinction instead of prescribing the classification itself.
+  review_after: 2026-11-17T03:47:38.521763+00:00
+  reviewed_at: 2026-11-03T03:47:38.521763+00:00
+  run_id: sirun_673a5a5770db4154a70617cf4160088a
